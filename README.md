@@ -8,7 +8,7 @@ The custom provider creates an OpenAI-based ReAct agent that can interact with M
 
 ## Prerequisites
 
-- Node.js 20 or higher
+- Node.js 22.13+ on the 22.x line, or Node.js 24 or higher
 - npm or yarn
 - OpenAI API key
 - [Promptfoo](https://promptfoo.dev/) installed globally or locally
@@ -210,11 +210,9 @@ plugins:
 ### Common Issues
 
 1. **"OpenAI API key is required" error**
-
    - Ensure `OPENAI_API_KEY` is set in your environment or `.env` file
 
 2. **"Failed to connect to MCP server" error**
-
    - Check that the MCP server command and path are correct
    - Ensure the MCP server is installed and executable
 
@@ -234,8 +232,7 @@ Contributions are welcome! Please:
 
 ### Local validation
 
-Run `npm ci`, `npm test`, and `npm run check` with a supported Node 20, 22,
-or 24 release. Faker requires Node 20.19+ or 22.13+ on those older lines.
+Run `npm ci --engine-strict`, `npm test`, and `npm run check`. CI tests Node.js 22, 24, and 26.
 The test suite includes local stdio and HTTP MCP server smoke tests, including
 the SDK Express JSON middleware. These cover the
 Faker-backed ERP and analytics fixtures, generated identifiers and dates,

@@ -22,7 +22,7 @@ npm run check
 npm run fix
 ```
 
-CI runs `npm test` on Node 20, 22, and 24, plus `npm run check` on Node 24. The required aggregate status is `CI Success`.
+CI runs `npm test` on Node 22, 24, and 26, plus `npm run check` on Node 26. The required aggregate status is `CI Success`.
 
 ## Code Layout
 

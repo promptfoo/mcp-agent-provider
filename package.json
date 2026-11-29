@@ -5,7 +5,7 @@
   "main": "src/openai-agent-provider.js",
   "type": "module",
   "engines": {
-    "node": ">=20"
+    "node": "^22.13.0 || >=24.0.0"
   },
   "scripts": {
     "test": "node --test",
@@ -38,6 +38,6 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.5.15"
+    "@biomejs/biome": "2.6.9"
   }
 }
